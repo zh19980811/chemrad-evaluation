@@ -1,0 +1,4 @@
+sample_id,reference_smiles
+isotope,[18F]C
+stereo,F[C@H](Cl)Br
+missing,CCO
